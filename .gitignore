@@ -1,0 +1,6 @@
+*.pyc
+__pycache__/
+*.o
+*.exe
+MOLockRange.dll
+
