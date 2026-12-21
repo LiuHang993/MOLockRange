@@ -1,5 +1,12 @@
 # MOLockRange
 
+> **已拆分（2026-12-21）**：本仓库保留旧的合并版作为历史归档，新用户建议使用三个独立仓库：
+> [MOAERange](https://github.com/LiuHang993/MOAERange)（AE 射程加成）、
+> [MOAirCombat](https://github.com/LiuHang993/MOAirCombat)（双弹仓与空战）、
+> [MOEngineerRepair](https://github.com/LiuHang993/MOEngineerRepair)（工程师车内维修）。
+> 三个独立 DLL 的 hook 互不重叠，可以同时安装；旧的合并版 `MOLockRange.dll` 与它们功能重复，
+> 不要与拆分版同时安装。
+
 面向《红色警戒 2：尤里的复仇》/ 心灵终结（Mental Omega）的 32 位 Syringe 扩展 DLL。  
 在 Ares 3.0 + Phobos 环境下，这个 DLL 提供三组彼此独立的扩展：
 
